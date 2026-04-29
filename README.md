@@ -85,4 +85,48 @@ Highlights books with highest user ratings.
 - Suggests books based on similar user behavior
 
 
+## 📂 Project Structure
+
+## 📁 Dataset Details
+- 100+ Books
+- 20+ Authors
+- 10+ Categories
+- 50+ Members
+- 200+ Borrow Records
+- 100+ Reviews
+
+Dataset was manually curated to simulate real-world library operations.
+
+## 💡 Business Use Case
+
+This system can be used by:
+- Libraries
+- EdTech platforms
+- Online book platforms
+
+It helps in:
+- Improving user engagement
+- Personalizing recommendations
+- Analyzing reading trends
+
+
+
+## 🔥 Key Learnings
+- Database design and normalization
+- Writing complex SQL queries
+- Data analysis using SQL
+- Building recommendation logic
+- Debugging real-world data issues
+
+
+## 🚀 Future Enhancements
+- Integrate with Power BI dashboard
+- Build API using Python
+- Add real-time recommendation engine
+  
+
+## 📢 Conclusion
+This project demonstrates how SQL can be used not just for data storage, but also for analytics and building intelligent systems like recommendation engines.
+
+
 
